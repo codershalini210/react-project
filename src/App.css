@@ -26,24 +26,29 @@
     background-color: white;
     color:orange;
 }
-.Infosection
-{
+.Infosection {
     text-align: center;
-    box-shadow: 0px 0px 12px gray;
-    background-color: rgb(245, 241, 241);
-    padding:25px;
+    padding: 40px;
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 152, 0, 0.2);
+    margin: 30px auto;
+    width: 85%;
 }
-.Infosection>h1{
-    color: orange;
-}   
-.Infosection>p
-{
-    line-height: 25px;
+
+.Infosection > h1 {
+    color: #e65100;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.Infosection > p {
+    line-height: 28px;
     font-size: 18px;
-    word-spacing: 5px;
-    color: gray;
+    word-spacing: 4px;
+    color: #555;
 }
-.prize-section{
+/* .prize-section{
     padding:25px;
     padding-left:10%;
     width: 49%;
@@ -57,6 +62,86 @@
 }
 .prize-section>h2{
 color:orange
+} */
+ .prize-section {
+    width: 50%;
+    margin: 40px auto;
+    padding: 35px;
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    border-radius: 18px;
+    border: 2px solid #ff9800;
+    box-shadow: 0 12px 30px rgba(255, 152, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.prize-section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(255, 152, 0, 0.35);
+}
+
+.prize-section h2 {
+    text-align: center;
+    color: #e65100;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.prize-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.prize-section ul li {
+    background: #ffffff;
+    margin-bottom: 15px;
+    padding: 14px 20px;
+    border-radius: 12px;
+    border-left: 6px solid #ff9800;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.prize-section ul li:hover {
+    background-color: #fff8e1;
+    transform: scale(1.03);
+    cursor: pointer;
 }
 
 
+.Category-container
+{
+    display: flex;
+    gap:20px;
+    padding-left:20px;
+    padding-right:20px;
+}
+.Category
+{
+    background-color: #ffa500;
+    /* color:white; */
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    padding:20px;
+    justify-content: center;
+    align-items: center;
+}
+.Category>h1
+{
+    width:80%;
+    border-radius: 30px;
+    text-align: center;
+    padding:10px;
+    background-color: rgb(255, 136, 0);
+}
+.Category>img
+{
+    width:80%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+}

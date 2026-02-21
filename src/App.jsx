@@ -4,6 +4,7 @@ import "./App.css"
 import Propseg from "./components/propseg"
 import Infosection from "./components/Infosection"
 import Prize from "./components/Prize"
+import Cards from "./Cards"
 export default function App()
 {
   let desart = "Art is a diverse range of human activities and products involving creative or imaginative talent, designed to express technical proficiency, beauty, emotional power, or conceptual ideas. It serves as a form of communication that transcends language, often evoking aesthetic or emotional responses through visual, auditory, or performing"
@@ -35,6 +36,7 @@ let heading2 = "Every Winner will get"
       <Prize prize={prize2} heading={heading2}></Prize>
     </div>
     <Infosection heading="Competitions" description={descomp}></Infosection>
+    <Cards></Cards>
     </>
   )
 } 
